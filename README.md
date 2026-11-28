@@ -6,7 +6,7 @@ Click empty pane area to add a circle. Click a circle to select it (orange strok
 
 ## Requirements
 
-- JDK 21+ (sample uses JavaFX 25)
+- JDK 25+ (sample uses JavaFX 25)
 - Maven 3.9+
 
 ## Run
